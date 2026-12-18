@@ -1,8 +1,51 @@
-# 太阳雨中的小渔港堤岸
+# Sunshower Harbor · 太阳雨中的小渔港堤岸
+
+**[Explore in your browser · 在线体验](https://loaff123.github.io/SunshowerHarbor/)**　|　[60-second tour · 一分钟运镜](https://loaff123.github.io/SunshowerHarbor/?tour)　|　[4K gallery · 高清图册](https://loaff123.github.io/SunshowerHarbor/shots/)
+
+[English](#english) · [简体中文](#简体中文)
+
+[![Nagiura Harbor in a sunshower · 太阳雨中的凪浦港](shots/previews/01-nagiura.jpg)](https://loaff123.github.io/SunshowerHarbor/)
+
+## English
+
+It’s 4:27 on a July afternoon. The last ferry leaves Nagiura at five. Two instrument cases sit on the steps and a ginger cat is waiting out the rain under a boat.
+
+This interactive Three.js miniature runs in a WebGL 2 browser. Codex built the scene from the [design brief](https://github.com/Wendystar0628/AI-All-Round-Bench) and a visual reference. The models, textures and motion are generated in code. Give the harbor a few seconds to appear on the first visit.
+
+| [Step aboard](https://loaff123.github.io/SunshowerHarbor/?view=helm) | [Dive below the pier](https://loaff123.github.io/SunshowerHarbor/?view=anchor) | [Find the cat](https://loaff123.github.io/SunshowerHarbor/?view=shelter) |
+| --- | --- | --- |
+| [![Wheelhouse](shots/previews/25-helm.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=helm) | [![Underwater](shots/previews/22-anchor.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=anchor) | [![Cat under the boat](shots/previews/06-shelter.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=shelter) |
+
+### Explore
+
+Drag to orbit, right-drag to pan and scroll to zoom. Double-click a detail to focus on it. On a touchscreen, drag with one finger to orbit and use two to pan or pinch. Press **Space** to start the tour or drag to take over. **Home** resets the view.
+
+| Key | View | With Shift |
+| --- | --- | --- |
+| 1 | Fishing fleet | Music stand by the window |
+| 2 | Seagulls | Kitchen |
+| 3 | Follow the cat | Tatami room |
+| 4 | Ride the white boat | Radar and fish finder |
+| 5 | Warehouse | Fish crates and ice |
+| 6 | Ferry terminal | Tote bag and ticket |
+| 7 | School of fish | Cutaway view |
+| 8 | Lighthouse | Lantern optics |
+| 9 | Hillside path | Instruments and umbrella |
+| 0 | Harbor overview | Hermit crab |
+
+### Run offline
+
+Download and extract the repository. With Node.js installed, double-click **启动渔港.cmd** on Windows or run `node server.cjs --quiet` in the project directory and open the local address it prints. All dependencies ship with the project. A browser with hardware acceleration works best. If your device struggles with WebGL, the [gallery](https://loaff123.github.io/SunshowerHarbor/shots/) also works on its own.
+
+The camera sequence lives in `src/tour.js`. For frame-by-frame capture, see the [export example](#一分钟镜头与逐帧接口) below. Three.js r180, OrbitControls and RoundedBoxGeometry are included under the [MIT license](vendor/LICENSE).
+
+## 简体中文
+
+**[直接进入渔港](https://loaff123.github.io/SunshowerHarbor/)**　|　[跟随一分钟运镜](https://loaff123.github.io/SunshowerHarbor/?tour)　|　[浏览 28 张 4K 照片](https://loaff123.github.io/SunshowerHarbor/shots/)
+
+在线版无需下载安装，首次打开请稍等几秒。鼠标拖动旋转，滚轮缩放。触屏可单指旋转，双指缩放或平移。在线图册可以从每张照片直接回到对应的三维机位。
 
 七月二十一日，凪浦港。候船室的钟指向下午四点二十七分，去水之岛的末班船五点开。长椅上落着吹奏乐部的帆布包，台阶边放着两只乐器箱。雨快停时，躲在船底的橘猫会自己走出来。
-
-![太阳雨中的凪浦港](shots/previews/01-nagiura.jpg)
 
 这是一个使用 Three.js 制作的实时三维微缩场景，由 Codex 根据[设计题面](https://github.com/Wendystar0628/AI-All-Round-Bench)和视觉参考独立编写。鼠标可以一路从堤岸转到水下，或者跟着渔船出港。场景模型、纹理和动画由代码生成。
 
@@ -10,7 +53,7 @@
 | --- | --- | --- |
 | ![船舱](shots/previews/25-helm.jpg) | ![水线](shots/previews/22-anchor.jpg) | ![橘猫](shots/previews/06-shelter.jpg) |
 
-## 第一次观看
+## 离线运行
 
 从 GitHub 下载时，选择 **Code → Download ZIP** 后完整解压。Windows 需要 Node.js（本项目用 Node.js 22 测试），推荐使用开启硬件加速的 Chrome 或 Edge。下文中的本机链接需在启动后使用。
 
