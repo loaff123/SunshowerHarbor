@@ -1,0 +1,11 @@
+scratch/
+.planning/
+node_modules/
+*.log
+Thumbs.db
+.DS_Store
+/Publish/
+/SunshowerHarbor.zip
+/太阳雨渔港3D渲染.md
+/参考图.png
+/题面来源与许可.txt
