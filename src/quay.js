@@ -292,12 +292,14 @@ export function quay(root, updates) {
     const c = speck.pick([0xdedccc, 0xbec6a6, 0x838d6f]);
     cyl(cut, c, x, y, 0.01, rr, rr, rr * 0.667, 6).rotation.x = pi / 2;
   }
-  // Landing steps
+  // Embed each support in its tread, keeping the two top faces apart.
+  const treadThickness = 0.15;
   for (let i = 0; i < 5; i++) {
     const x = west + 0.165 + 0.33 * i,
-      h = H - 0.186 * (i + 1);
-    box(p, tide(0xc0c3b6), x, (h - 2.56) * 0.5, 2.57, 0.331, h + 2.56, 2.22, 0.017);
-    box(p, cement(0xe0e0d4), x, h - 0.075, 2.57, 0.335, 0.15, 2.235, 0.013);
+      h = H - 0.186 * (i + 1),
+      supportTop = h - treadThickness + 0.03;
+    box(p, tide(0xc0c3b6), x, (supportTop - 2.56) * 0.5, 2.57, 0.331, supportTop + 2.56, 2.22, 0.017);
+    box(p, cement(0xe0e0d4), x, h - treadThickness / 2, 2.57, 0.335, treadThickness, 2.235, 0.013);
   }
   box(p, tide(0x8d9f9e), -2.94, -1.15, 2.57, 1.129, 2.765, 2.28, 0.015);
   box(p, cement(0xced2cf), -2.94, 0.3, 2.57, 1.155, 0.17, 2.32, 0.024);
