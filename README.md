@@ -8,7 +8,7 @@
 
 It’s 4:27 p.m. on July 21. The last ferry leaves Nagiura at five. Someone from the school band left a tote bag on the bench and two instrument cases on the steps. Watch the boat as the rain lets up. A ginger cat will emerge from underneath it.
 
-This interactive Three.js miniature runs in a WebGL 2 browser. Codex built the scene from the [design brief](https://github.com/Wendystar0628/AI-All-Round-Bench) and a visual reference. The models, textures and motion are generated in code. Give the harbor a few seconds to appear on the first visit. You can follow a fishing boat out of the harbor or slip beneath the surface. Each photo in the online gallery takes you to the same moment and camera angle in the scene.
+This interactive Three.js miniature runs in a WebGL 2 browser. The scene follows the [design brief](https://github.com/Wendystar0628/AI-All-Round-Bench) and a visual reference. The models, textures and motion are generated in code. Give the harbor a few seconds to appear on the first visit. You can follow a fishing boat out of the harbor or slip beneath the surface. Each photo in the online gallery takes you to the same moment and camera angle in the scene.
 
 | [Step aboard](https://loaff123.github.io/SunshowerHarbor/?view=helm) | [Dive below the pier](https://loaff123.github.io/SunshowerHarbor/?view=anchor) | [Find the cat](https://loaff123.github.io/SunshowerHarbor/?view=shelter) |
 | --- | --- | --- |
