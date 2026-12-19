@@ -8,7 +8,7 @@
 
 It’s 4:27 p.m. on July 21. The last ferry leaves Nagiura at five. Someone from the school band left a tote bag on the bench and two instrument cases on the steps. Watch the boat as the rain lets up. A ginger cat will emerge from underneath it.
 
-This interactive Three.js miniature runs in a WebGL 2 browser. The scene follows the [design brief](https://github.com/Wendystar0628/AI-All-Round-Bench) and a visual reference. The models, textures and motion are generated in code. Give the harbor a few seconds to appear on the first visit. You can follow a fishing boat out of the harbor or slip beneath the surface. Each photo in the online gallery takes you to the same moment and camera angle in the scene.
+This interactive Three.js miniature runs in a WebGL 2 browser. The models, textures and motion are generated in code. Give the harbor a few seconds to appear on the first visit. You can follow a fishing boat out of the harbor or slip beneath the surface. Each photo in the online gallery takes you to the same moment and camera angle in the scene.
 
 | [Step aboard](https://loaff123.github.io/SunshowerHarbor/?view=helm) | [Dive below the pier](https://loaff123.github.io/SunshowerHarbor/?view=anchor) | [Find the cat](https://loaff123.github.io/SunshowerHarbor/?view=shelter) |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ The local server listens only on `127.0.0.1`. The local links above use the defa
 
 Use a browser with WebGL 2 and ES modules. Chrome or Edge with hardware acceleration works well. The renderer samples at twice the width and height of the window, so a 4K viewport can be demanding. Try a smaller window on devices with limited video memory. The [online gallery](https://loaff123.github.io/SunshowerHarbor/shots/) also works independently.
 
-All dependencies are in `vendor/`. Offline use requires no internet connection, npm install or build step. The scene runs independently of the reference image, gallery, design brief and development files.
+All dependencies are in `vendor/`. Offline use requires no internet connection, npm install or build step.
 
 ## Frame-by-frame capture
 
@@ -87,4 +87,4 @@ try {
 - `boats.js`, `wheelhouse.js` and `mooring.js` build the vessels, interiors and lines. `quay.js`, `architecture.js` and `hill.js` build the waterfront and hillside homes.
 - `rain.js`, `breeze.js`, `cat.js`, `gulls.js` and `tidepool.js` coordinate the weather, wildlife and reactions to the camera’s distance.
 
-Nagiura is fictional. The project generates its models, patterns, signs and animation in code. Three.js r180, OrbitControls and RoundedBoxGeometry are included under the [MIT license](vendor/LICENSE).
+Nagiura is fictional. The project generates its models, patterns, signs and animation in code.
