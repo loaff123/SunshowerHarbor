@@ -316,6 +316,7 @@ addEventListener('resize', () => {
   } else cinema(time);
 });
 addEventListener('keydown', (e) => {
+  if (e.code === 'Space' && e.target.closest?.('#viewer-tools')) return;
   if (mode === 'export' || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
   if (/^(Digit|Numpad)[0-9]$/.test(e.code)) {
     const number = Number(e.code.at(-1));
@@ -374,6 +375,7 @@ window.videoExport = {
     stopMotion();
     fps = rate;
     mode = 'export';
+    document.getElementById('viewer-tools').hidden = true;
     controls.enabled = false;
     // Prime all render targets at the caller's resolution before exposing
     // frame zero. This also covers begin() immediately after a viewport resize.
@@ -398,6 +400,7 @@ window.videoExport = {
   end() {
     if (mode !== 'export') return;
     mode = 'manual';
+    document.getElementById('viewer-tools').hidden = still;
     controls.enabled = true;
     previous = performance.now();
     time = backup.time;

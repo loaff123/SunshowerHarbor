@@ -15,6 +15,8 @@ This interactive Three.js miniature runs in a WebGL 2 browser. The scene follows
 | [![Wheelhouse](shots/previews/25-helm.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=helm) | [![Underwater](shots/previews/22-anchor.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=anchor) | [![Cat under the boat](shots/previews/06-shelter.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=shelter) |
 | [Wheelhouse in 4K](shots/25-helm.png) | [Underwater in 4K](shots/22-anchor.png) | [Cat in 4K](shots/06-shelter.png) |
 
+Open **Guide** for camera controls and the photo album. Use **English / 中文** in the top right to switch languages without restarting. The controls fade when idle. Move the pointer, tap the scene or press Tab to bring them back. They stay hidden during frame export.
+
 ## Run offline
 
 Choose **Code → Download ZIP** on GitHub and extract the entire archive. The included launcher requires Node.js (tested with version 22). On Windows, double-click **启动渔港.cmd** to open the harbor in your default browser. On any platform, you can run `node server.cjs --quiet` in the project directory and open the address it prints. The first load takes a few seconds to build the models, draw the textures and prepare the shaders. Leave the server window open while you explore. Press `Ctrl+C` or close the window to stop the server.

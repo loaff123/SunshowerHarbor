@@ -1,31 +1,63 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#dafafa" />
-    <meta name="description" content="Explore a miniature fishing harbor in a sunshower. Follow the cat, step aboard or dive below the pier in this interactive Three.js scene." />
+    <meta name="description" data-cn="一座太阳雨中的微缩渔港。跟着橘猫、登上渔船，或潜到码头下面。" content="Explore a miniature fishing harbor in a sunshower. Follow the cat, step aboard or dive below the pier in this interactive Three.js scene." />
     <meta property="og:title" content="Sunshower Harbor · 太阳雨中的小渔港堤岸" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://loaff123.github.io/SunshowerHarbor/" />
     <meta property="og:image" content="https://loaff123.github.io/SunshowerHarbor/shots/previews/01-nagiura.jpg" />
     <meta property="og:image:alt" content="Fishing boats, a red and white lighthouse and a cutaway view of the sea at Nagiura Harbor" />
     <meta name="twitter:card" content="summary_large_image" />
-    <title>太阳雨中的小渔港堤岸 · 凪浦</title>
+    <title data-zh="太阳雨中的小渔港堤岸 · 凪浦">Sunshower Harbor · Nagiura</title>
     <link rel="icon" href="data:," />
     <style>
       html,body{height:100%;overflow:hidden;margin:0;background:linear-gradient(#b8edf8,#f6fffc)}
       canvas{width:100%;height:100%;display:block;touch-action:none;outline:none}
       canvas:active{cursor:grabbing}
-    </style>
+    #viewer-tools{--ink:#153d42;--paper:#fffcf3f2;--edge:#24585336;--accent:#cf512d;--active:#00605c}
+#viewer-tools{position:fixed;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));z-index:1;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;transition:opacity .25s;color:var(--ink)}
+#viewer-tools.idle:not(:has(:focus-visible,[aria-expanded=true])){opacity:0;pointer-events:none}
+#viewer-tools .bar,#notes{background:var(--paper);border:1px solid var(--edge);border-radius:10px;box-shadow:0 3px 14px #10233118;backdrop-filter:blur(12px)}
+#viewer-tools .bar{display:flex;align-items:center;gap:12px;width:max-content;margin-left:auto;padding:0 14px;font-size:13px}
+#viewer-tools a,#viewer-tools button{cursor:pointer;color:inherit}
+#viewer-tools button{background:none;font:inherit;border:0;padding:0;display:flex;align-items:center;gap:7px}
+#viewer-tools button::after{content:"";height:15px;margin-left:5px;border-right:1px solid var(--edge)}
+#viewer-tools button::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+#viewer-tools .bar a,#viewer-tools button{line-height:38px;text-decoration:none}
+#viewer-tools a[aria-current=true],#viewer-tools a:hover,#viewer-tools button:hover{color:var(--active);text-decoration:underline;text-underline-offset:4px}
+#viewer-tools :focus-visible{outline:2px solid var(--active);outline-offset:2px}
+#notes{box-sizing:border-box;width:min(322px,calc(100vw - 32px));margin:8px 0 0;padding:17px 19px;max-height:calc(100dvh - 85px);overflow:auto}
+#notes h1{font:600 21px/1.25 Georgia,"Songti SC",serif;margin:0 0 10px}
+#notes p{margin:8px 0 0}
+#notes a{display:inline-block;text-underline-offset:4px;margin-top:12px}
+@media(prefers-reduced-motion:reduce){#viewer-tools{transition:none}}
+</style>
     <script type="importmap">
       {"imports":{"three":"./vendor/three.module.min.js"}}
     </script>
   </head>
   <body>
     <canvas
-      aria-label="太阳雨中的小渔港堤岸，左键旋转，右键平移，滚轮缩放，双击对焦，空格播放一分钟运镜，数字 1 至 9 切换观察位置，Home 复位。"
+      aria-label="Nagiura Harbor. Drag to orbit, right-drag to pan, scroll to zoom or double-click to focus. Space starts a one-minute tour. Keys 1 to 9 change views. Home resets the camera." data-cn="太阳雨中的小渔港堤岸，左键旋转，右键平移，滚轮缩放，双击对焦，空格播放一分钟运镜，数字 1 至 9 切换观察位置，Home 复位。"
     ></canvas>
-    <script type="module" src="./src/main.js"></script>
+    <nav id="viewer-tools" aria-label="Viewing options">
+  <div class="bar">
+    <button id="show-notes" type="button" aria-expanded="false" aria-controls="notes" data-zh="操作指南">Guide</button>
+    <a href="?lang=en" hreflang="en" lang="en" aria-current="true">English</a>
+    <a href="?lang=zh" hreflang="zh-CN" lang="zh-CN">中文</a>
+  </div>
+  <section id="notes" hidden>
+    <h1 data-zh="太阳雨中的凪浦港">Sunshower Harbor</h1>
+    <p data-zh="左键拖动旋转，右键拖动平移，滚轮缩放。双击渔船，跟着它出海。">Drag to orbit, right-drag to pan and scroll to zoom. Double-click a boat to follow it.</p>
+    <p data-zh="触屏可单指旋转，双指平移或捏合缩放。">On a touchscreen, drag with one finger to orbit. Pan or pinch with two.</p>
+    <p data-zh="按空格播放一分钟运镜。按 3 看猫，4 登船，7 潜入水下，Home 返回全景。">Press Space for a one-minute tour. Try 3 for the cat, 4 to board the boat, 7 to dive and Home to return.</p>
+    <a data-gallery href="./shots/index.html" data-zh="浏览 28 张 4K 照片 →">Browse 28 photos in 4K →</a>
+  </section>
+</nav>
+<script src="./src/language.js"></script>
+<script type="module" src="./src/main.js"></script>
   </body>
 </html>

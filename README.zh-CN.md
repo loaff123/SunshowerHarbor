@@ -2,9 +2,9 @@
 
 [English](README.md) · **简体中文**
 
-**[直接进入渔港](https://loaff123.github.io/SunshowerHarbor/)** · [一分钟运镜](https://loaff123.github.io/SunshowerHarbor/?tour) · [浏览 28 张 4K 照片](https://loaff123.github.io/SunshowerHarbor/shots/)
+**[直接进入渔港](https://loaff123.github.io/SunshowerHarbor/?lang=zh)** · [一分钟运镜](https://loaff123.github.io/SunshowerHarbor/?tour&lang=zh) · [浏览 28 张 4K 照片](https://loaff123.github.io/SunshowerHarbor/shots/?lang=zh)
 
-[![太阳雨中的凪浦港](shots/previews/01-nagiura.jpg)](https://loaff123.github.io/SunshowerHarbor/)
+[![太阳雨中的凪浦港](shots/previews/01-nagiura.jpg)](https://loaff123.github.io/SunshowerHarbor/?lang=zh)
 
 七月二十一日，凪浦港。候船室的钟指向下午四点二十七分，去水之岛的末班船五点开。长椅上落着吹奏乐部的帆布包，台阶边放着两只乐器箱。雨快停时，躲在船底的橘猫会自己走出来。
 
@@ -12,10 +12,12 @@
 
 在线版无需下载安装，首次打开请稍等几秒。鼠标拖动旋转，滚轮缩放。触屏可单指旋转，双指缩放或平移。在线图册可以从每张照片直接回到对应的三维机位。
 
-| [走进驾驶舱](https://loaff123.github.io/SunshowerHarbor/?view=helm) | [潜入水下](https://loaff123.github.io/SunshowerHarbor/?view=anchor) | [找找船底的橘猫](https://loaff123.github.io/SunshowerHarbor/?view=shelter) |
+| [走进驾驶舱](https://loaff123.github.io/SunshowerHarbor/?view=helm&lang=zh) | [潜入水下](https://loaff123.github.io/SunshowerHarbor/?view=anchor&lang=zh) | [找找船底的橘猫](https://loaff123.github.io/SunshowerHarbor/?view=shelter&lang=zh) |
 | --- | --- | --- |
-| [![船舱](shots/previews/25-helm.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=helm) | [![水线之下](shots/previews/22-anchor.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=anchor) | [![船底的橘猫](shots/previews/06-shelter.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=shelter) |
+| [![船舱](shots/previews/25-helm.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=helm&lang=zh) | [![水线之下](shots/previews/22-anchor.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=anchor&lang=zh) | [![船底的橘猫](shots/previews/06-shelter.jpg)](https://loaff123.github.io/SunshowerHarbor/?view=shelter&lang=zh) |
 | [船舱原图](shots/25-helm.png) | [水下原图](shots/22-anchor.png) | [橘猫原图](shots/06-shelter.png) |
+
+从右上角选择 **English / 中文** 可原地切换语言。「操作指南」里有镜头快捷键和图册入口。控件会自动隐去，移动鼠标、轻触画面或按 Tab 即可唤回。导出时控件会完全隐藏。
 
 ## 离线运行
 
